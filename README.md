@@ -128,10 +128,11 @@ Image → CNN/ViT Encoder → Feature Vector → LSTM/Transformer Decoder → Ca
 
 | Model Config | BLEU-1 | BLEU-2 | BLEU-4 |
 |---|---|---|---|
-| CNN + LSTM (Baseline) | 0.42 | 0.28 | 0.12 |
-| ViT + LSTM | 0.51 | 0.35 | 0.18 |
-| CNN + Transformer | 0.48 | 0.33 | 0.16 |
-| ViT + Transformer | **0.55** | **0.39** | **0.21** |
+
+
+
+
+
 
 > Best performance achieved with **ViT + Transformer** configuration.
 
